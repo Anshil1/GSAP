@@ -1,0 +1,18 @@
+gsap.to(".box1",{
+  x:800,
+  duration:2,
+  delay:1,
+  rotate:360,
+  borderRadius:"50%",
+  scale:1,
+  backgroundColor:"blue",
+  repeat:-1,
+  yoyo:true,
+})
+gsap.from("h1",{
+  color:"red",
+  duration:1,
+  delay:1,
+  y:1200,
+  stagger:0.3
+}) 

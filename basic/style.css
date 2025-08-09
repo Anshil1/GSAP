@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+.box1{
+  height: 100px;
+  width:100px;
+  background-color: brown;
+}
+.box2{
+  height: 100px;
+  width:100px;
+  background-color: blueviolet;
+}
+h1{
+ color: white;
+}
